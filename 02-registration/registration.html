@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Student registration | Westbridge College</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <div class="brand">
+          <img class="icon" src="assets/graduation-cap-ffffff.svg" alt="" />
+          Westbridge College
+        </div>
+        <h1>Student registration</h1>
+      </div>
+    </header>
+    <main class="wrap">
+      <form id="registration" method="post">
+        <div class="fields">
+          <label>
+            Full name
+            <input
+              name="fullName"
+              required
+              maxlength="70"
+              pattern=".*\S.*"
+              placeholder="Enter full name"
+              autocomplete="name"
+            />
+          </label>
+          <label>
+            Email address
+            <input
+              name="email"
+              type="email"
+              required
+              placeholder="student@example.com"
+              autocomplete="email"
+            />
+          </label>
+          <label>
+            Phone number
+            <input
+              name="phone"
+              type="tel"
+              required
+              inputmode="tel"
+              pattern="\+?[0-9]{7,15}"
+              title="Enter 7 to 15 digits with an optional leading +"
+              placeholder="Enter phone number"
+              autocomplete="tel"
+            />
+          </label>
+          <label>
+            Date of birth
+            <input name="birthDate" type="date" required autocomplete="bday" />
+          </label>
+          <fieldset>
+            <legend>Gender</legend>
+            <div class="options">
+              <label>
+                <input type="radio" name="gender" value="Male" required />
+                Male
+              </label>
+              <label>
+                <input type="radio" name="gender" value="Female" />
+                Female
+              </label>
+              <label>
+                <input type="radio" name="gender" value="Other" />
+                Other
+              </label>
+            </div>
+          </fieldset>
+          <label>
+            Course
+            <select name="course" required>
+              <option value="">Select a course</option>
+              <option>Computer Science</option>
+              <option>Business Administration</option>
+              <option>Visual Design</option>
+            </select>
+          </label>
+        </div>
+        <div class="actions">
+          <p>
+            <img class="icon" src="assets/info-526874.svg" alt="" />
+            Entries last until you reload the page.
+          </p>
+          <button type="submit">
+            Register student
+            <img class="icon" src="assets/arrow-right-ffffff.svg" alt="" />
+          </button>
+        </div>
+      </form>
+      <p id="message" role="status"></p>
+      <section>
+        <h2>
+          <img class="icon" src="assets/users-087569.svg" alt="" />
+          Registered students
+          <span id="count">3</span>
+        </h2>
+        <table aria-label="Registered students">
+          <thead>
+            <tr>
+              <th>Roll no.</th>
+              <th>Name</th>
+              <th>Course</th>
+            </tr>
+          </thead>
+          <tbody id="students">
+            <tr>
+              <td>WB001</td>
+              <td>Isha Patel</td>
+              <td>Visual Design</td>
+            </tr>
+            <tr>
+              <td>WB002</td>
+              <td>Rohan Das</td>
+              <td>Computer Science</td>
+            </tr>
+            <tr>
+              <td>WB003</td>
+              <td>Meera Singh</td>
+              <td>Business Administration</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </body>
+</html>
