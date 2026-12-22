@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Raj Kumar | Student portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="home">
+    <header class="wrap">
+      <a class="brand" href="#home">
+        <img class="icon" src="assets/code-xml-364cf5.svg" alt="" />
+        Raj Kumar
+      </a>
+      <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu">
+        <img class="icon" src="assets/menu.svg" alt="" />
+      </button>
+      <nav id="nav" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About me</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="contact-link">
+          Contact
+          <img class="icon" src="assets/arrow-up-right-ffffff.svg" alt="" />
+        </a>
+      </nav>
+    </header>
+    <main>
+      <section class="wrap hero">
+        <div>
+          <p class="eyebrow">Hello, I’m</p>
+          <h1>
+            Raj
+            <br />
+            <span>Kumar.</span>
+          </h1>
+          <p class="intro">
+            I’m a first-year B.Tech student in Computer Science. I’m learning web development by
+            building small projects with HTML, CSS, and JavaScript.
+          </p>
+          <div class="links">
+            <a class="primary" href="#projects">
+              View projects
+              <img class="icon" src="assets/arrow-down-ffffff.svg" alt="" />
+            </a>
+            <a
+              class="github"
+              href="https://github.com/newhere021"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img class="icon" src="assets/github.svg" alt="" />
+              GitHub
+            </a>
+          </div>
+        </div>
+        <figure>
+          <img src="assets/initials.svg" alt="Raj Kumar" />
+          <span class="stamp" aria-hidden="true">
+            <img class="icon" src="assets/code-xml-ffffff.svg" alt="" />
+          </span>
+          <svg class="star" viewBox="0 0 100 100" aria-hidden="true">
+            <path
+              d="M50 0V100M0 50H100M15 15L85 85M15 85L85 15"
+              stroke="currentColor"
+              stroke-width="11"
+            />
+          </svg>
+        </figure>
+      </section>
+      <div class="tint">
+        <div class="wrap info">
+          <section id="about">
+            <h2>About me</h2>
+            <p>
+              My first web projects include a student registration form and a calculator. They
+              helped me learn how to check user input and show results on a page.
+            </p>
+            <p>In my free time, I enjoy playing chess, gaming, and watching movies.</p>
+          </section>
+          <section id="education">
+            <h2>Education</h2>
+            <ul>
+              <li>
+                <span>First year · In progress</span>
+                <h3>B.Tech in Computer Science</h3>
+                Bachelor of Technology
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+      <section id="skills" class="wrap">
+        <h2>Skills</h2>
+        <ul>
+          <li>
+            <img class="icon" src="assets/file-code-2-364cf5.svg" alt="" />
+            HTML
+          </li>
+          <li>
+            <img class="icon" src="assets/palette-364cf5.svg" alt="" />
+            CSS
+          </li>
+          <li>
+            <img class="icon" src="assets/braces-364cf5.svg" alt="" />
+            JavaScript
+          </li>
+          <li>
+            <img class="icon" src="assets/panels-top-left-364cf5.svg" alt="" />
+            Responsive design
+          </li>
+          <li>
+            <img class="icon" src="assets/git-branch-364cf5.svg" alt="" />
+            Git
+          </li>
+        </ul>
+      </section>
+      <section id="projects" class="wrap">
+        <h2>Projects</h2>
+        <!-- These relative links open the other four practicals in the collection. -->
+        <div class="projects">
+          <a href="../01-introduction/index.html">
+            <img class="preview" src="assets/introduction.webp" alt="" />
+            <h3>
+              My introduction
+              <img class="icon" src="assets/arrow-up-right.svg" alt="" />
+            </h3>
+            <p>A one-page profile with a photo and lists of my education and hobbies.</p>
+          </a>
+          <a href="../02-registration/registration.html">
+            <img class="preview" src="assets/registration.webp" alt="" />
+            <h3>
+              Student registration
+              <img class="icon" src="assets/arrow-up-right.svg" alt="" />
+            </h3>
+            <p>A form that checks student details and adds a row to a class list.</p>
+          </a>
+          <a href="../03-college/index.html">
+            <img class="preview" src="assets/college.webp" alt="" />
+            <h3>
+              College website
+              <img class="icon" src="assets/arrow-up-right.svg" alt="" />
+            </h3>
+            <p>A campus homepage with expandable course descriptions.</p>
+          </a>
+          <a href="../04-calculator/index.html">
+            <img class="preview" src="assets/calculator.webp" alt="" />
+            <h3>
+              Simple calculator
+              <img class="icon" src="assets/arrow-up-right.svg" alt="" />
+            </h3>
+            <p>A two-number calculator with four operations and input checks.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p>Connect with me on LinkedIn or explore my projects on GitHub.</p>
+        <div class="links">
+          <a
+            id="profile"
+            href="https://www.linkedin.com/in/raj-kumar-543623429/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img class="icon" src="assets/linkedin-ffffff.svg" alt="" />
+            LinkedIn
+            <img class="icon" src="assets/arrow-up-right-ffffff.svg" alt="" />
+          </a>
+          <button
+            id="copy"
+            aria-label="Copy LinkedIn profile link"
+            title="Copy LinkedIn profile link"
+          >
+            <img class="icon" src="assets/copy-ffffff.svg" alt="" />
+          </button>
+          <a href="https://github.com/newhere021" target="_blank" rel="noopener noreferrer">
+            <img class="icon" src="assets/github-ffffff.svg" alt="" />
+            GitHub
+            <img class="icon" src="assets/arrow-up-right-ffffff.svg" alt="" />
+          </a>
+        </div>
+        <p id="status" role="status"></p>
+        <a href="#home" class="top">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
