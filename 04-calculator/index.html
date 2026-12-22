@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simple calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>
+          <img class="icon" src="assets/calculator-d3fa87.svg" alt="" />
+          Simple calculator
+        </h1>
+        <button id="clear" type="button" title="Clear both numbers">
+          <img class="icon" src="assets/rotate-ccw-ffffff.svg" alt="" />
+          Clear
+        </button>
+      </header>
+      <section class="screen" aria-label="Calculator display" aria-live="polite">
+        <div class="label">Result</div>
+        <p id="expression">Enter two numbers</p>
+        <output id="result" for="first second">0</output>
+      </section>
+      <div class="numbers">
+        <label>
+          First number
+          <input id="first" type="number" step="any" placeholder="0" required />
+        </label>
+        <label>
+          Second number
+          <input id="second" type="number" step="any" placeholder="0" required />
+        </label>
+      </div>
+      <div class="operations">
+        <button data-operation="+">
+          <span>+</span>
+          Add
+        </button>
+        <button data-operation="−">
+          <span>−</span>
+          Subtract
+        </button>
+        <button data-operation="×">
+          <span>×</span>
+          Multiply
+        </button>
+        <button data-operation="÷">
+          <span>÷</span>
+          Divide
+        </button>
+      </div>
+    </main>
+  </body>
+</html>
