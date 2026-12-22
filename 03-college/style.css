@@ -1,0 +1,266 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("assets/DM.ttf") format("truetype");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  font-optical-sizing: none;
+  margin: 0;
+  font:
+    16px/1.55 "DM Sans",
+    Arial,
+    sans-serif;
+}
+h1,
+h2,
+h3,
+p,
+ul,
+figure {
+  margin: 0;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+.icon {
+  width: 1.25em;
+  height: 1.25em;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+:focus-visible {
+  outline: 3px solid #3875ef;
+  outline-offset: 4px;
+}
+:root {
+  --navy: #112c4b;
+  --gold: #f2c561;
+}
+body {
+  color: var(--navy);
+  background: #fdfcf9;
+}
+.wrap {
+  width: min(1160px, 88%);
+  margin: auto;
+}
+header,
+nav,
+.logo,
+footer .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header {
+  padding: 24px 0;
+  gap: 20px;
+}
+.logo {
+  font:
+    bold 26px Georgia,
+    serif;
+  letter-spacing: -1px;
+  gap: 12px;
+}
+.logo img {
+  width: 36px;
+  height: 36px;
+}
+nav {
+  gap: clamp(18px, 3vw, 45px);
+  font-weight: 600;
+  font-size: 15px;
+}
+nav a {
+  padding: 5px 0;
+  border-bottom: 2px solid transparent;
+  transition:
+    color 0.2s,
+    border-color 0.2s;
+}
+nav a:hover,
+nav a:focus-visible {
+  border-color: #c88a19;
+  color: #9c6100;
+}
+.hero {
+  background:
+    linear-gradient(90deg, #061932ed, #081e39a6 43%, #081e3905 85%),
+    url("assets/campus.jpg") center 52% / cover;
+  color: white;
+  padding: clamp(60px, 7vw, 105px) 0;
+}
+.label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #965e08;
+}
+.label::before {
+  content: "";
+  width: 34px;
+  height: 2px;
+  background: #d69e33;
+}
+.hero .label {
+  color: #ffe09d;
+}
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+h1 {
+  font-size: clamp(45px, 5.6vw, 82px);
+  margin: 22px 0;
+}
+.hero p:not(.label) {
+  max-width: 480px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 30px;
+  padding: 14px 23px;
+  background: var(--gold);
+  color: var(--navy);
+  border-radius: 4px;
+  font-weight: 700;
+}
+.button:hover {
+  background: #ffdf8e;
+}
+#courses,
+#about {
+  padding: 60px 0;
+}
+h2 {
+  font-size: clamp(36px, 4vw, 50px);
+  margin: 12px 0 26px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+article {
+  border: 1px solid #deded8;
+  border-top: 3px solid var(--navy);
+  padding: 28px;
+  background: white;
+}
+article .icon {
+  width: 34px;
+  height: 34px;
+}
+h3 {
+  font-size: 27px;
+  margin: 22px 0 14px;
+}
+article p,
+#about p:not(.label) {
+  color: #536070;
+  line-height: 1.7;
+}
+details {
+  margin-top: 23px;
+}
+summary {
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+summary:hover,
+details[open] summary {
+  color: #975c00;
+}
+details p {
+  margin-top: 10px;
+}
+#about {
+  border-top: 1px solid #deded8;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 7%;
+}
+#about img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: center 70%;
+}
+footer {
+  padding: 45px 0;
+  color: white;
+  background: var(--navy);
+}
+footer h2 {
+  font-size: 32px;
+  margin: 0 0 12px;
+}
+footer a {
+  color: #ffda87;
+  overflow-wrap: anywhere;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 840px) {
+  header,
+  footer .wrap {
+    flex-direction: column;
+    gap: 18px;
+  }
+  nav {
+    width: min(100%, 410px);
+    font-size: 14px;
+    gap: 8px;
+  }
+  .hero {
+    background-image: linear-gradient(90deg, #061932ed, #06193273), url("assets/campus.jpg");
+  }
+  .cards,
+  #about {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  #courses,
+  #about {
+    padding: 42px 0;
+  }
+  footer {
+    text-align: center;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
