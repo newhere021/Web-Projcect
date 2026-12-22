@@ -94,6 +94,7 @@ header .wrap {
   width: 35px;
   height: 35px;
   object-fit: cover;
+  object-position: 50% 24%;
   border-radius: 50%;
 }
 .heading {

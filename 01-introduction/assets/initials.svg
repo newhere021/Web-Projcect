@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600">
-  <rect width="480" height="600" fill="#172b67"/>
-  <circle cx="40" cy="45" r="170" fill="#344fe7"/>
-  <circle cx="466" cy="590" r="216" fill="#344fe7"/>
-  <circle cx="240" cy="300" r="182" stroke="#94afff" fill="none" stroke-width="2"/>
-  <text x="234" y="360" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="170" font-weight="700" letter-spacing="-8">RK</text>
-</svg>
